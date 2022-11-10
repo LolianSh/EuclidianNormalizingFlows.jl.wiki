@@ -16,4 +16,5 @@ Ideas to test:
 * GMM
 * Funnel
 * Real dataset?
+* Eggbox
 * Standardize benchmark
